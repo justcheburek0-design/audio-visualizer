@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Visualizer - Particle Magic</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Top Controls -->
+        <div class="controls-top">
+            <div class="logo">🎵 Audio Visualizer</div>
+            
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="particles">Particles</button>
+                <button class="mode-btn" data-mode="waves">Waves</button>
+                <button class="mode-btn" data-mode="bars">Bars</button>
+                <button class="mode-btn" data-mode="spiral">Spiral</button>
+                <button class="mode-btn" data-mode="galaxy">Galaxy</button>
+                <button class="mode-btn" data-mode="dna">DNA</button>
+            </div>
+
+            <div class="color-presets">
+                <button class="color-btn" data-color="neon" style="background: linear-gradient(45deg, #00ffff, #ff00ff)"></button>
+                <button class="color-btn" data-color="fire" style="background: linear-gradient(45deg, #ff0000, #ffff00)"></button>
+                <button class="color-btn" data-color="ocean" style="background: linear-gradient(45deg, #0066ff, #00ffcc)"></button>
+                <button class="color-btn" data-color="sunset" style="background: linear-gradient(45deg, #ff6b6b, #ffd93d)"></button>
+                <button class="color-btn" data-color="forest" style="background: linear-gradient(45deg, #00ff88, #88ff00)"></button>
+            </div>
+
+            <button id="fullscreenBtn" class="control-btn" title="Fullscreen (F)">⛶</button>
+            
+            <div class="preset-controls">
+                <button id="savePresetBtn" class="control-btn" title="Save Preset">💾 Save</button>
+                <button id="loadPresetBtn" class="control-btn" title="Load Preset">📂 Load</button>
+                <button id="demoModeBtn" class="control-btn" title="Demo Mode (D)">🎬 Demo</button>
+                <button id="helpBtn" class="control-btn" title="Help (H)">❓ Help</button>
+            </div>
+        </div>
+
+        <!-- Canvas -->
+        <canvas id="visualizer"></canvas>
+
+        <!-- Bottom Controls -->
+        <div class="controls-bottom">
+            <div class="audio-controls">
+                <button id="micBtn" class="control-btn">🎤 Microphone</button>
+                <label for="fileInput" class="control-btn">📁 Upload Audio</label>
+                <input type="file" id="fileInput" accept="audio/*" style="display: none;">
+                <button id="playPauseBtn" class="control-btn" disabled>▶️ Play</button>
+            </div>
+
+            <div class="settings">
+                <div class="slider-group">
+                    <label>Particles: <span id="particleCount">500</span></label>
+                    <input type="range" id="particleSlider" min="100" max="2000" value="500" step="100">
+                </div>
+                <div class="slider-group">
+                    <label>Sensitivity: <span id="sensitivity">50</span></label>
+                    <input type="range" id="sensitivitySlider" min="10" max="100" value="50">
+                </div>
+            </div>
+
+            <div class="record-controls">
+                <button id="recordBtn" class="control-btn record-btn">⏺️ Record</button>
+                <button id="screenshotBtn" class="control-btn">📷 Screenshot</button>
+                <button id="downloadBtn" class="control-btn" style="display: none;">💾 Download</button>
+            </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="info-panel">
+            <div class="info-item">FPS: <span id="fps">60</span></div>
+            <div class="info-item">Audio: <span id="audioStatus">No input</span></div>
+            <div class="info-item">BPM: <span id="bpm">--</span></div>
+            <div class="info-item">Beat: <span id="beat">--</span></div>
+        </div>
+    </div>
+
+    <script src="audio.js"></script>
+    <script src="visualizer.js"></script>
+    <script src="waveform.js"></script>
+    <script src="spectrum.js"></script>
+    <script src="performance.js"></script>
+    <script src="help.js"></script>
+    <script src="recorder.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

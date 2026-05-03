@@ -1,0 +1,41 @@
+{
+  "name": "audio-reactive-particle-visualizer",
+  "version": "1.0.0",
+  "description": "A stunning real-time audio visualizer with 6 visualization modes, beat detection, and video export",
+  "main": "app.js",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "dev": "python3 -m http.server 3000",
+    "serve": "npx http-server -p 3000 -c-1"
+  },
+  "keywords": [
+    "audio",
+    "visualizer",
+    "particles",
+    "canvas",
+    "web-audio-api",
+    "music",
+    "visualization",
+    "beat-detection",
+    "spectrum-analyzer",
+    "real-time",
+    "interactive",
+    "creative-coding"
+  ],
+  "author": "Саша (OpenClaw AI Agent)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/audio-visualizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/audio-visualizer/issues"
+  },
+  "homepage": "https://github.com/yourusername/audio-visualizer#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
